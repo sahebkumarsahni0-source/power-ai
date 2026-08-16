@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+.app-layout {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  background: #05070d;
+  overflow: hidden;
+}
+
+.app {
+  flex: 1;
+  min-width: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #05070d;
+  color: white;
+}
+
+.chat-header {
+  height: 76px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 22px;
+  background: #0b101a;
+  border-bottom: 1px solid #202938;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  font-weight: 800;
+}
+
+.chat-info {
+  flex: 1;
+}
+
+.chat-info h2 {
+  margin: 0;
+  color: white;
+  font-size: 17px;
+}
+
+.chat-info span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #8b95a7;
+  font-size: 12px;
+}
+
+.chat-info i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.menu-button {
+  border: 0;
+  background: transparent;
+  color: white;
+  font-size: 26px;
+}
+
+.chat-area {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 25px 20px;
+}
+
+.message-row {
+  display: flex;
+  margin: 14px 0;
+}
+
+.message-row.ai {
+  justify-content: flex-start;
+}
+
+.message-row.user {
+  justify-content: flex-end;
+}
+
+.message-bubble {
+  max-width: 70%;
+  padding: 13px 16px;
+  border-radius: 18px;
+  background: #161c28;
+  color: white;
+}
+
+.message-row.user .message-bubble {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+}
+
+.message-bubble p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.message-bubble span {
+  display: block;
+  margin-top: 5px;
+  font-size: 10px;
+  opacity: 0.55;
+  text-align: right;
+}
+
+.message-input {
+  flex-shrink: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px 20px;
+  background: #05070d;
+}
+
+.message-input input {
+  flex: 1;
+  height: 52px;
+  padding: 0 18px;
+  border: 1px solid #293448;
+  border-radius: 18px;
+  outline: none;
+  background: #111827;
+  color: white;
+}
+
+.message-input input::placeholder {
+  color: #6b7280;
+}
+
+.attach-button,
+.send-button {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 15px;
+  color: white;
+  cursor: pointer;
+}
+
+.attach-button {
+  background: #1f2937;
+}
+
+.send-button {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    display: none;
+  }
+
+  .message-bubble {
+    max-width: 85%;
+  }
+}
